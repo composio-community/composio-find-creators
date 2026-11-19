@@ -1,0 +1,19 @@
+{
+  "name": "composio-find-creators",
+  "displayName": "Composio Find Creators",
+  "version": "0.1.0",
+  "description": "Composio Find Creators gives Claude live public data from Instagram, TikTok, YouTube, X, Threads, Facebook, Reddit and LinkedIn, plus the Meta, TikTok and Google ad libraries. Look up any public creator or brand's profile and recent posts, work out average views and engagement, read what was said in a video, see how an audience reacts in the comments, search posts by topic, find a creator's accounts on other platforms, and see which ads a brand is running. Good for influencer vetting, competitor tracking and content research.",
+  "author": {
+    "name": "Composio",
+    "url": "https://composio.dev"
+  },
+  "homepage": "https://github.com/composio-community/composio-find-creators",
+  "repository": "https://github.com/composio-community/composio-find-creators",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://composio.dev/privacy",
+  "keywords": [
+    "composio",
+    "mcp",
+    "scrapecreators"
+  ]
+}
