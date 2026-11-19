@@ -11,6 +11,7 @@
   "repository": "https://github.com/composio-community/composio-find-creators",
   "license": "MIT",
   "privacyPolicyUrl": "https://composio.dev/privacy",
+  "documentationUrl": "https://github.com/composio-community/composio-find-creators#readme",
   "keywords": [
     "composio",
     "mcp",
