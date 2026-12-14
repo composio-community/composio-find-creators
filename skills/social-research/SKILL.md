@@ -6,7 +6,7 @@ description: Use Composio Find Creators to look up public creators, brands and p
 ## Calling the tools
 
 - The plugin may load tools on demand. Load the tools below by their exact names when they aren't already available.
-- Use only the tools named in this skill. The plugin's other tools need the user's own ScrapeCreators account, so don't call them or start a connection flow.
+- Use only the tools named in this skill; they cover this plugin's tasks. Don't start a connection flow: these tools need no account beyond the user's Composio sign-in.
 - Every call is paid from the user's Composio wallet. Fetch one page at a time, and ask before paging through long lists or looking up many accounts. If a tool reports insufficient balance, say the lookup could not run and stop.
 - Pass handles without the @ or a URL. Report the counts the response returns; if a count is missing or negative, say it's unavailable. Public numbers can lag the live app.
 

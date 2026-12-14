@@ -4,7 +4,7 @@
 
 Composio Find Creators gives Claude live public data from Instagram, TikTok, YouTube, X, Threads, Facebook, Reddit and LinkedIn, plus the Meta, TikTok and Google ad libraries. Look up any public creator or brand's profile and recent posts, work out average views and engagement, read what was said in a video, see how an audience reacts in the comments, search posts by topic, find a creator's accounts on other platforms, and see which ads a brand is running. Good for influencer vetting, competitor tracking and content research.
 
-Sign in with your Composio account; no social media logins are needed. It runs on Composio Instant tools, so lookups are paid from your Composio wallet. It reads public data only and can't post, message or see private accounts.
+Sign in with your Composio account; no social media logins are needed. It reads public data only and can't post, message or see private accounts.
 
 ## What it can do
 
