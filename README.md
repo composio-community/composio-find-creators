@@ -1,4 +1,4 @@
-<img src="assets/logo.png" alt="Composio Find Creators logo" width="96">
+![Composio Find Creators logo](.claude-plugin/icon.png)
 
 # Composio Find Creators
 

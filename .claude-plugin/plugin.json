@@ -10,7 +10,8 @@
   "homepage": "https://github.com/composio-community/composio-find-creators",
   "repository": "https://github.com/composio-community/composio-find-creators",
   "license": "MIT",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://composio.dev/privacy",
   "keywords": [
     "composio",
     "mcp",
